@@ -53,7 +53,7 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 
 ## Lists
-(In this example, leading and trailing spaces are shown with with dots: ⋅)
+
 ```
 1. First ordered list item
 2. Another item
