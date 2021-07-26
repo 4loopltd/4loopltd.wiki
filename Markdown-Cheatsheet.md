@@ -1,4 +1,4 @@
-# Markdown Cheatsheet
+# Markdown Cheat sheet
 
 ## Headers
 ```
@@ -53,6 +53,7 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 
 ## Lists
+(In this example, leading and trailing spaces are shown with with dots: ⋅)
 ```
 1. First ordered list item
 2. Another item
@@ -92,7 +93,7 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 
 ## Links
-
+There are two ways to create links.
 ```
 [I'm an inline-style link](https://www.google.com)
 
@@ -172,7 +173,7 @@ Inline `code` has `back-ticks around` it.
 
 Inline `code` has `back-ticks around` it.
 
-Blocks of code are either fenced by lines with three back-ticks ```, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
+Blocks of code are either fenced by lines with three back-ticks ` ``` `, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
 
 
 ```javascript
@@ -305,3 +306,16 @@ Underscores
 
 
 ## Line Breaks
+
+My basic recommendation for learning how line breaks work is to experiment and discover -- hit <Enter> once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. "Markdown Toggle" is your friend.
+
+Here are some things to try out:
+
+```
+Here's a line for us to start with.
+
+This line is separated from the one above by two newlines, so it will be a *separate paragraph*.
+
+This line is also a separate paragraph, but...
+This line is only separated by a single newline, so it's a separate line in the *same paragraph*.
+```
