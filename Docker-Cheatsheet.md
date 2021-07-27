@@ -1,9 +1,9 @@
 # Docker Cheat sheet
 
-## Run
+## Compose Run
 From your project directory, start up your application by running `docker-compose up`
 
-## Run Detached mode
+## Compose Run Detached mode
 If you want to run your services in the background, you can pass the `-d` flag (for “detached” mode) `docker-compose up -d` and use `docker-compose ps` to see what is currently running
 
 ## Stop
@@ -15,12 +15,17 @@ You can bring everything down, removing the containers entirely, with the `down`
 ## List images
 To list local images `docker image ls` or `docker images`
 
-
 ## Currently running
 To see what is currently running `docker-compose ps` or `docker ps -a`
 
+## Run
+`docker run -d -v jenkins_home:/var/jenkins_home -p 8080:8080 -p 50000:50000 jenkins/jenkins-maven`
+
 ## Connect as root
 `docker exec -u root -t -i [container id] bash`
+
+## Commit
+commit current container changes to new image `docker commit [container id] jenkins/jenkins-maven`
 
 ## Commands
 The `docker-compose run` command allows you to run one-off commands for your services. For example, to see what environment variables are available to the web service `docker-compose run web env`
