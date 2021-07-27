@@ -109,6 +109,7 @@ chmod 666 mydoc.txt – read/write by anybody! (the devil loves this one!)
 chmod 755 mydoc.txt – rwx for owner, rx for group and rx for the world
 chmod 777 mydoc.txt – read, write, execute for all! (may not be the best plan in the world...) 
 
+
 # Using `tar`
 First we'll start with 'tar'. This program assembles various files into one package, commonly called a "tarball". Let's say you have some files - notes that you've taken during this course.
 
