@@ -54,6 +54,12 @@ webapp:
     - DEBUG=1
 ```
 
+## logs
+To check the logs for a service
+```
+docker-compose logs -f {service_name}
+```
+
 ## Help
 See `docker-compose --help` to see other available commands.
 
