@@ -67,6 +67,14 @@ To check the logs for a service
 `docker-compose exec redis redis-cli`  
 Here `redis` is the service name and `redis-cli` is the command name. You can get more help on `docker-compose exec` command using the `docker-compose exec --help` command.
 
+## Fatal error "root" does not exist
+Say your trying to access `psql` from postgres container  
+`docker-compose exec postgres psql`  
+Your get the error `psql: FATAL: role “root” does not exist`.  By default, the user needs to be `postgres`. So, let’s modify our command: 
+`docker-compose exec postgres psql -U postgres`  
+Now you should get to the `psql` shell inside the postgres container
+
+
 ## Help
 See `docker-compose --help` to see other available commands.
 
