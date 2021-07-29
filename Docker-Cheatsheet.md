@@ -18,8 +18,13 @@ To list local images `docker image ls` or `docker images`
 ## Currently running
 To see what is currently running `docker-compose ps` or `docker ps -a`
 
-## Connect as root
-`docker exec -u root -t -i [container id] bash`
+## Connect as root  
+`docker exec -u root -t -i [container id] bash`  
+or  
+`docker-compose exec {service name} bash`
+
+## No bash  
+`docker-compose exec {service name} sh`
 
 ## Commit
 commit current container changes to new image `docker commit [container id] jenkins/jenkins-maven`
@@ -56,9 +61,11 @@ webapp:
 
 ## logs
 To check the logs for a service
-```
-docker-compose logs -f {service_name}
-```
+`docker-compose logs -f {service_name}`
+
+## Run a command
+`docker-compose exec redis redis-cli`  
+Here `redis` is the service name and `redis-cli` is the command name. You can get more help on `docker-compose exec` command using the `docker-compose exec --help` command.
 
 ## Help
 See `docker-compose --help` to see other available commands.
