@@ -14,11 +14,11 @@ OK
 ```
 
 ## Auth
-`auth admin password`  
+`auth username password`  
 or  
 `auth password`
 
-## Cli commands
+## Example Cli commands
 Find keys with param
 `KEYS *`
 Example
