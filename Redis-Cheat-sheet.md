@@ -51,7 +51,9 @@ Example
 1) "pubsub:queue"
 ```
 
-### Redis Strings Commands
+## Redis Commands by type
+
+### Strings Commands
 Following table lists some basic commands to manage strings in Redis.  
 
 1	SET key value
@@ -116,7 +118,7 @@ Appends a value to a key
 
 
 
-### Redis Hash Commands
+### Hash Commands
 Following table lists some basic commands related to hash.  
 
 
@@ -163,7 +165,7 @@ Gets all the values in a hash
 Incrementally iterates hash fields and associated values
 
 
-### Redis Lists Commands
+### Lists Commands
 Following table lists some basic commands related to lists.  
 
 1	BLPOP key1 [key2 ] timeout
@@ -217,7 +219,7 @@ Appends one or multiple values to a list
 17	RPUSHX key value
 Appends a value to a list, only if the list exists
 
-### Redis Sets Commands
+### Sets Commands
 Following table lists some basic commands related to sets.  
 
 1	SADD key member1 [member2]
@@ -265,7 +267,7 @@ Adds multiple sets and stores the resulting set in a key
 15	SSCAN key cursor [MATCH pattern] [COUNT count]
 Incrementally iterates set elements
 
-### Redis PubSub Commands
+### PubSub Commands
 Following table lists some basic commands related to Redis Pub/Sub.  
 
 1	PSUBSCRIBE pattern [pattern ...]
@@ -286,7 +288,7 @@ Listens for messages published to the given channels.
 6	UNSUBSCRIBE [channel [channel ...]]
 Stops listening for messages posted to the given channels.
 
-### Redis Transaction Commands
+### Transaction Commands
 Following table shows some basic commands related to Redis transactions.  
 
 1	DISCARD
@@ -304,7 +306,7 @@ Forgets about all watched keys
 5	WATCH key [key ...]
 Watches the given keys to determine the execution of the MULTI/EXEC block
 
-### Redis Connection Commands
+### Connection Commands
 Following table lists some basic commands related to Redis connections.  
 
 1	AUTH password
@@ -322,7 +324,7 @@ Closes the current connection
 5	SELECT index
 Changes the selected database for the current connection
 
-### Redis Server Commands
+### Server Commands
 Following table lists some basic commands related to Redis server.  
 
 1	BGREWRITEAOF
