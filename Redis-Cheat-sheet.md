@@ -44,6 +44,13 @@ Example
 10) "phil"
 ```
 
+## List channels
+`PUBSUB CHANNELS`
+Example
+```
+1) "pubsub:queue"
+```
+
 ### Redis Strings Commands
 Following table lists some basic commands to manage strings in Redis.  
 
