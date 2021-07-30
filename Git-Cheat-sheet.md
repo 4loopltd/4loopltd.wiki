@@ -59,7 +59,7 @@ git push -u origin master
 git log
 git rebase -i HEAD~4
 git push origin master --force
-``
+```
 
 ## Revert
 
